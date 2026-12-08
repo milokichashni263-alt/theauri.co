@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AURI | Handmade Collections</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@600,700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#40151f;--muted:#786b64;--cream:#f4ece4;--paper:#fbf7f1;--line:#e6d8cb;--brown:#6b2635;--serif:"DM Serif Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif;--display:"Clash Display",Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans)}a{color:inherit;text-decoration:none}button{font:inherit}
+.topline{height:4px;background:var(--brown)}.announcement{background:#40151f;color:#f5e9df;text-align:center;padding:8px 12px;font:11px var(--serif);letter-spacing:.12em}
+header{position:sticky;top:0;z-index:10;background:rgba(255,253,250,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{max-width:1180px;margin:auto;padding:19px 30px;display:flex;align-items:center;justify-content:space-between}
+.logo{font:28px var(--serif);letter-spacing:.3em;padding-left:.3em}.navlinks{display:flex;gap:32px;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#5f594f}
+.navlinks a:hover{color:var(--brown)}.navorder,.btn{background:var(--brown);color:white;padding:14px 20px;font-size:10px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--ink);cursor:pointer}
+.navorder:hover,.btn:hover{background:var(--brown);border-color:var(--brown)}.menu{display:none;border:0;background:none;font-size:23px}
+.hero{max-width:1180px;margin:auto;padding:74px 30px 82px;display:grid;grid-template-columns:1fr .95fr;gap:65px;align-items:center}
+.kicker{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--brown)}
+h1{font:700 clamp(48px,6vw,78px)/1.02 var(--display);letter-spacing:-.035em;margin:22px 0}
+.herotext{font:16px/1.8 var(--serif);color:var(--muted);max-width:410px}.actions{display:flex;gap:24px;align-items:center;margin-top:30px}
+.simplelink{font-size:10px;letter-spacing:.14em;text-transform:uppercase;border-bottom:1px solid #b9ad9e;padding-bottom:5px}
+.hero-centered{grid-template-columns:1.1fr .7fr;min-height:420px}.hero-mark{height:300px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#6b2635;position:relative}.mark-a{font:normal 270px/.8 var(--serif);color:#eadbd0}.mark-line{width:76px;height:1px;background:#9b7c72;margin:22px 0 14px}.mark-caption{font-size:9px;letter-spacing:.22em;color:#786b64}
+.heroimage{height:440px;position:relative;overflow:hidden;background:linear-gradient(rgba(246,236,226,.48),rgba(246,236,226,.48)),url('auri-hero-maroon-beige.jpg') center/cover}
+.heroimage:before{content:"";position:absolute;inset:0;background:rgba(246,236,226,.22)}
+.heroimage:after{content:"AURI";position:absolute;top:24px;right:25px;font:italic 17px var(--serif);letter-spacing:.15em;color:#40151f}
+.section{padding:76px 30px}.inner{max-width:1120px;margin:auto}.heading{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:30px}
+h2{font:normal clamp(35px,4vw,49px)/1.1 var(--serif);margin:11px 0 0}.sub{font:14px/1.7 var(--serif);color:var(--muted);max-width:330px;margin:0}
+.collectiontiles{display:grid;grid-template-columns:1fr 1fr;gap:20px}.tile{height:360px;position:relative;overflow:hidden;display:flex;align-items:end;background:#eadbd0}
+.tile:nth-child(2){background:#e8d7ce}.tileart{position:absolute;inset:0;transition:transform .45s}
+.tile:hover .tileart{transform:scale(1.04)}
+.tileart.crochet{background:radial-gradient(ellipse at 50% 38%,#f6eee4 0 13%,transparent 14%),radial-gradient(ellipse at 36% 58%,#b9a48f 0 13%,transparent 14%),radial-gradient(ellipse at 65% 57%,#d1bca7 0 16%,transparent 17%),linear-gradient(135deg,#d6c8b8,#f0e8de)}
+.tileart.bouquet{background:radial-gradient(ellipse at 42% 30%,#f4cfc9 0 8%,transparent 9%),radial-gradient(ellipse at 60% 25%,#fff0e9 0 9%,transparent 10%),radial-gradient(ellipse at 36% 45%,#bc7770 0 10%,transparent 11%),radial-gradient(ellipse at 64% 48%,#e3b2a5 0 11%,transparent 12%),linear-gradient(135deg,#dfcbc1,#f3e7df)}
+.tilecaption{z-index:1;width:100%;padding:27px;color:#fff;background:linear-gradient(transparent,rgba(30,25,21,.65))}
+.tilecaption h3{font:normal 39px var(--serif);margin:0 0 7px}.tilecaption span{font-size:10px;letter-spacing:.15em;text-transform:uppercase}
+.bouquetsection{background:var(--cream)}.carouselhead{display:flex;justify-content:space-between;align-items:end;margin-bottom:26px}
+.controls{display:flex;gap:8px}.arrow{width:42px;height:42px;border:1px solid #cfc5b8;background:transparent;color:var(--ink);font-size:20px;cursor:pointer}.arrow:hover{background:var(--ink);color:#fff}
+.carousel{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 54px)/4);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-behavior:smooth;padding-bottom:8px}
+.carousel::-webkit-scrollbar{display:none}.bouquetcard{scroll-snap-align:start;min-width:0}
+.photo{aspect-ratio:4/4.7;background:linear-gradient(145deg,#e8ddd1,#f4eee7);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.photo:before{content:"";width:54%;height:60%;border-radius:50% 50% 5px 5px;background:linear-gradient(150deg,#f4d9d1,#b77c73);clip-path:polygon(50% 0,62% 28%,100% 20%,77% 48%,92% 70%,57% 61%,50% 100%,40% 61%,8% 70%,24% 47%,0 20%,38% 28%)}
+.photo.cool:before{background:linear-gradient(150deg,#d5e2ee,#7897b8)}.photo.red:before{background:linear-gradient(150deg,#e6c5bd,#a94f4d)}.photo.lilac:before{background:linear-gradient(150deg,#e7d9e8,#a68da9)}
+.photo small{position:absolute;bottom:12px;left:12px;background:#fffdf9d9;padding:7px 9px;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#61584e}
+.cardinfo{padding:14px 2px 5px}.cardinfo h3{font:normal 20px var(--serif);margin:0 0 6px}.cardinfo p{font-size:11px;color:var(--muted);margin:0 0 12px}.cardfoot{display:flex;align-items:center;justify-content:space-between}.cardfoot button{border:0;border-bottom:1px solid #9f9384;background:none;padding:0 0 4px;font-size:9px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+.sizes{margin-top:36px;padding:24px 27px;background:#eee2d7;display:flex;justify-content:space-between;align-items:center;gap:25px}.sizes h3{font:normal 24px var(--serif);margin:0 0 6px}.sizes p{font-size:12px;color:var(--muted);margin:0;line-height:1.6}
+.crochetsection{background:var(--paper)}.filters{display:flex;flex-wrap:wrap;gap:9px;margin:24px 0 28px}.filter{padding:10px 15px;border:1px solid #d7cec2;background:transparent;font-size:10px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;color:#5d564d}.filter.active,.filter:hover{background:var(--ink);color:white;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.item{min-width:0}.item[hidden]{display:none}.item .photo{aspect-ratio:4/4.5}.item .photo:before{border-radius:25%;background:linear-gradient(145deg,#e8d9c9,#b99d83);clip-path:none}.item:nth-child(2) .photo:before{background:linear-gradient(145deg,#e5d7dd,#b89da9)}.item:nth-child(3) .photo:before{background:linear-gradient(145deg,#e7d8c5,#b8a17f)}.item:nth-child(4) .photo:before{background:linear-gradient(145deg,#e6d1cf,#b87d7a)}
+.ordersection{text-align:center;padding:78px 25px;background:#eee2d7}.ordersection p{max-width:450px;margin:15px auto 25px;color:var(--muted);font:15px/1.8 var(--serif)}
+footer{background:#40151f;color:#f8f4ed;padding:36px 30px}.foot{max-width:1120px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:20px}.footlogo{font:25px var(--serif);letter-spacing:.25em}.footnote{font-size:10px;letter-spacing:.12em;color:#c8bfb3}
+@media(max-width:800px){.nav{padding:16px 20px}.navlinks{display:none;position:absolute;top:100%;left:0;right:0;padding:22px;background:var(--paper);border-bottom:1px solid var(--line);flex-direction:column}.navlinks.open{display:flex}.navorder{display:none}.menu{display:block}.hero{grid-template-columns:1fr;padding:58px 20px;gap:10px}.hero-centered{grid-template-columns:1fr}.hero-mark{height:180px}.mark-a{font-size:160px}.section{padding:58px 20px}.tile{height:290px}.carousel{grid-auto-columns:calc((100% - 18px)/2.15)}.grid{grid-template-columns:repeat(2,1fr)}.heading{display:block}.sub{margin-top:13px}.sizes{display:block}.sizes .simplelink{display:inline-block;margin-top:15px}.foot{display:block}.footnote{display:block;margin-top:20px}}
+@media(max-width:420px){.collectiontiles{gap:10px}.tile{height:235px}.tilecaption{padding:15px}.tilecaption h3{font-size:28px}.carousel{grid-auto-columns:78%}.controls{gap:5px}.arrow{width:36px;height:36px}}
+</style>
+</head>
+<body>
+<div class="topline"></div><div class="announcement">Handmade with care · AURI</div>
+<header><nav class="nav">
+<a class="logo" href="#home">AURI</a>
+<div class="navlinks" id="navlinks"><a href="#home">Home</a><a href="#collections">Collections</a><a href="#bouquets">Bouquets</a><a href="#crochet">Crochet</a></div>
+<a class="navorder" href="#order">Order on Instagram</a>
+<button class="menu" id="menu" aria-label="Open menu">☰</button>
+</nav></header>
+<main id="home">
+<section class="hero hero-centered">
+<div class="hero-copy">
+<div class="kicker">AURI · HANDMADE COLLECTIONS</div>
+<h1>Crochet &amp; bouquets,<br>made by hand.</h1>
+<p class="herotext">Explore our crochet collection and handmade bouquets. Every order is prepared by hand in Karachi.</p>
+<div class="actions"><a class="btn" href="#collections">Explore collections</a><a class="simplelink" href="#bouquets">View bouquets</a></div>
+</div>
+<div class="hero-mark" aria-hidden="true"><span class="mark-a">A</span><span class="mark-line"></span><span class="mark-caption">CROCHET &nbsp;·&nbsp; BOUQUETS</span></div>
+</section>
+<section class="section" id="collections"><div class="inner">
+<div class="heading"><div><div class="kicker">Explore the shop</div><h2>Find your favourite</h2></div><p class="sub">Explore the pieces made for gifting, keeping and everything in between.</p></div>
+<div class="collectiontiles">
+<a class="tile" href="#crochet"><div class="tileart crochet"></div><div class="tilecaption"><h3>Crochet</h3><span>View collection ↗</span></div></a>
+<a class="tile" href="#bouquets"><div class="tileart bouquet"></div><div class="tilecaption"><h3>Bouquets</h3><span>View collection ↗</span></div></a>
+</div></div></section>
+<section class="section bouquetsection" id="bouquets"><div class="inner">
+<div class="carouselhead"><div><div class="kicker">AURI · Floral collection</div><h2>Bouquets</h2><p class="sub">A thoughtful arrangement for the moments worth remembering.</p></div><div class="controls"><button class="arrow" id="prev" aria-label="Previous bouquets">‹</button><button class="arrow" id="next" aria-label="Next bouquets">›</button></div></div>
+<div class="carousel" id="bouquetCarousel">
+<article class="bouquetcard"><div class="photo"><small>Ribbon</small></div><div class="cardinfo"><h3>Ribbon Bouquets</h3><p>Handmade ribbon flowers</p><div class="cardfoot"><span class="kicker">Choose a size</span><button onclick="orderProduct('Ribbon Bouquet')">Enquire ↗</button></div></div></article>
+<article class="bouquetcard"><div class="photo red"><small>Ribbon</small></div><div class="cardinfo"><h3>Classic Ribbon</h3><p>A ribbon bouquet made to order</p><div class="cardfoot"><span class="kicker">Choose a size</span><button onclick="orderProduct('Classic Ribbon Bouquet')">Enquire ↗</button></div></div></article>
+<article class="bouquetcard"><div class="photo cool"><small>Pipecleaner</small></div><div class="cardinfo"><h3>Pipecleaner Bouquets</h3><p>Colourful handmade flowers</p><div class="cardfoot"><span class="kicker">Choose a size</span><button onclick="orderProduct('Pipecleaner Bouquet')">Enquire ↗</button></div></div></article>
+<article class="bouquetcard"><div class="photo lilac"><small>Custom</small></div><div class="cardinfo"><h3>Custom Bouquets</h3><p>Made around your preferences</p><div class="cardfoot"><span class="kicker">Made for you</span><button onclick="orderProduct('Custom Bouquet')">Enquire ↗</button></div></div></article>
+</div>
+<div class="sizes"><div><h3>Choose your bouquet size</h3><p>Each bouquet will show its available sizes and price options. Final size names and pricing can be added to each product.</p></div><a class="simplelink" href="#order">Ask about a custom order ↗</a></div>
+</div></section>
+<section class="section crochetsection" id="crochet"><div class="inner">
+<div class="heading"><div><div class="kicker">AURI · Crochet collection</div><h2>Crochet pieces</h2></div><p class="sub">Everyday pieces, made one stitch at a time.</p></div>
+<div class="filters" id="filters"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="keychains">Keychains</button><button class="filter" data-filter="purses">Purses</button><button class="filter" data-filter="sweaters">Sweaters</button><button class="filter" data-filter="headbands">Headbands</button></div>
+<div class="grid">
+<article class="item" data-type="keychains"><div class="photo"><small>Keychains</small></div><div class="cardinfo"><h3>Crochet Keychains</h3><p>View available designs</p></div></article>
+<article class="item" data-type="purses"><div class="photo"><small>Purses</small></div><div class="cardinfo"><h3>Crochet Purses</h3><p>View available designs</p></div></article>
+<article class="item" data-type="sweaters"><div class="photo"><small>Sweaters</small></div><div class="cardinfo"><h3>Crochet Sweaters</h3><p>Made to order</p></div></article>
+<article class="item" data-type="headbands"><div class="photo"><small>Headbands</small></div><div class="cardinfo"><h3>Crochet Headbands</h3><p>View available designs</p></div></article>
+</div></div></section>
+<section class="ordersection" id="order"><div class="kicker">AURI · Orders</div><h2>Found something you love?</h2><p>For orders and custom requests, send us a message on Instagram. We’ll help you with the details.</p><a class="btn" id="iglink" href="#" target="_blank" rel="noopener">Message AURI on Instagram</a></section>
+</main>
+<footer><div class="foot"><div class="footlogo">AURI</div><div class="footnote">HANDMADE CROCHET & BOUQUETS</div></div></footer>
+<script>
+const carousel=document.getElementById('bouquetCarousel');
+document.getElementById('prev').addEventListener('click',()=>carousel.scrollBy({left:-carousel.clientWidth*.72,behavior:'smooth'}));
+document.getElementById('next').addEventListener('click',()=>carousel.scrollBy({left:carousel.clientWidth*.72,behavior:'smooth'}));
+document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{
+ document.querySelectorAll('.filter').forEach(b=>b.classList.toggle('active',b===btn));
+ document.querySelectorAll('.item').forEach(item=>item.hidden=btn.dataset.filter!=='all'&&item.dataset.type!==btn.dataset.filter);
+}));
+document.getElementById('menu').addEventListener('click',()=>document.getElementById('navlinks').classList.toggle('open'));
+document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));
+function orderProduct(name){
+ const username='YOUR_INSTAGRAM_USERNAME';
+ const url='https://www.instagram.com/'+username+'/';
+ if(username==='YOUR_INSTAGRAM_USERNAME'){alert('Add AURI’s Instagram username to connect ordering.');return;}
+ window.open(url,'_blank','noopener');
+}
+document.getElementById('iglink').addEventListener('click',e=>{
+ if(e.currentTarget.getAttribute('href')==='#'){e.preventDefault();alert('Add AURI’s Instagram username before publishing.');}
+});
+</script>
+</body></html>
